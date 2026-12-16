@@ -1,0 +1,1 @@
+FROM --platform=linux/amd64 anaconda/miniconda:26.9.4

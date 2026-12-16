@@ -1,0 +1,12 @@
+name: 2d_mask_design
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - sympy
+  - phidl
+  - pip
